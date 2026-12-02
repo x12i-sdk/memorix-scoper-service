@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "package": "@x12i/memorix-scoper-service",
+  "packageVersion": "3.2.4",
+  "npmUrl": "https://www.npmjs.com/package/@x12i/memorix-scoper-service",
+  "usageRepository": "https://github.com/x12i-sdk/memorix-scoper-service",
+  "sourceRepository": null,
+  "sourceCommit": null,
+  "sourcePackageDirectory": null,
+  "example": {
+    "title": "Load the package and list exports",
+    "entrypoint": "src/index.mjs",
+    "command": "npm start",
+    "requiresCredentials": false,
+    "validation": "pending",
+    "isolatedInstallation": true
+  },
+  "npmPackages": [
+    "@x12i/memorix-scoper-service"
+  ],
+  "publisher": "x12i-wire-agent"
+}
